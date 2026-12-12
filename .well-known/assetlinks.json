@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.montempo.app",
+      "sha256_cert_fingerprints": [
+        "EF:4A:8B:C2:5D:52:8F:B6:75:D8:81:14:9E:EA:E3:23:14:55:71:C1:40:5B:E1:CC:5A:42:CE:9C:9A:4E:90:0C"
+      ]
+    }
+  }
+]
